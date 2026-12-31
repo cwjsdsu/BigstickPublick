@@ -168,7 +168,7 @@ end module bitstuff
 !  declaring size of variables
 !---------------------------------------------------------------------------
 module precisions
-  integer,parameter :: lanc_prec =    4 
+  integer,parameter :: lanc_prec    = 4 
   integer,parameter :: basis_prec   = 8
   integer,parameter :: obs_prec     = 8
   integer,parameter :: egv_prec     = 8
